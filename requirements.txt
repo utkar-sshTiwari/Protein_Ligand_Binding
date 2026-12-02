@@ -1,0 +1,11 @@
+# core
+torch
+numpy
+matplotlib
+rdkit
+deepsmiles
+tensorboard
+pytest
+# optional: model graph drawing (visualize.py)
+torchviz
+graphviz
